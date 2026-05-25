@@ -143,7 +143,7 @@ Contributions welcome. SPECTER is in active development and there's plenty of ro
 
 ### Good first issues
 
-- 📸 Add screenshots to the README (see placeholders in `docs/screenshots/`)
+- 📸 Refresh or replace the README screenshots
 - 🎨 Additional color themes (amber/red/blue terminal variants)
 - 🏷️ Expand MITRE ATT&CK ID coverage in scenario validation
 - ♿ Accessibility audit (keyboard navigation, screen reader support)
